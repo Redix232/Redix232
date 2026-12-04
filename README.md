@@ -59,23 +59,6 @@ business challenges.
 - Technical SEO & Digital Strategy
 
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=Redix232&show_icons=true&theme=github_dark&hide_border=true"/>
-  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Redix232&layout=compact&theme=github_dark&hide_border=true"/>
-</p>
-
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=Redix232&theme=github-dark-blue&hide_border=true"/>
-</p>
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Redix232&theme=github-dark&hide_border=true&area=true"/>
-</p>
-
 
 ## 🌐 Connect With Me
 
