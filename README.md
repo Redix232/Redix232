@@ -1,16 +1,89 @@
-## Hi there 👋
 
-<!--
-**Redix232/Redix232** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi there, I'm Mateusz Wiemann 👋</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">
+Full Stack Developer | IT & SEO Manager | Tech Entrepreneur
+</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  🇵🇱 Based in Poland | 🌍 Building solutions worldwide
+</p>
+
+<p align="center">
+  <a href="https://wiemann.dev/">
+    <img src="https://img.shields.io/badge/Wiemann.dev-181717?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
+  <a href="https://zanzibar.wiemann.dev/">
+    <img src="https://img.shields.io/badge/Wiemann_Hotel_Solution-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+## 👨‍💻 About Me
+
+I'm **Mateusz Wiemann**, a Full Stack Developer, 
+technology entrepreneur and **IT & SEO Manager 
+at Studio Figura International**.
+
+I combine software engineering, IT management, 
+digital marketing and business strategy to build 
+scalable digital products and solve real-world 
+business challenges.
+
+## 🚀 Current Projects
+
+- 🏢 **Studio Figura International** — IT & SEO 
+  management, digital transformation and business systems.
+- 💻 **[Wiemann.dev](https://wiemann.dev/)** — Custom 
+  software development, web and mobile applications.
+- 🌍 **[Wiemann Hotel Solution](https://zanzibar.wiemann.dev/)** 
+  — Hospitality management software for the Zanzibar market.
+
+## 🛠️ Technology Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=php,laravel,python,flutter,dart,js,nodejs,mysql,docker,git,github,wordpress,linux,html,css&perline=8"/>
+</p>
+
+## 🎯 Areas of Expertise
+
+- Full Stack Development
+- Web & Mobile Applications
+- SaaS Product Development
+- Artificial Intelligence & AI Integration
+- CRM & PMS Systems
+- REST API & Third-party Integrations
+- Business Process Automation
+- IT Management & Digital Transformation
+- Technical SEO & Digital Strategy
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Redix232&show_icons=true&theme=github_dark&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Redix232&layout=compact&theme=github_dark&hide_border=true"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Redix232&theme=github-dark-blue&hide_border=true"/>
+</p>
+
+## 🌐 Connect With Me
+
+- Website: https://wiemann.dev/
+- Hotel Solution: https://zanzibar.wiemann.dev/
+- GitHub: https://github.com/Redix232/
+
+---
+
+<p align="center">
+  <i>Building technology. Solving problems. Creating business value.</i>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Redix232&color=blue&style=flat-square&label=PROFILE+VIEWS"/>
+</p>
